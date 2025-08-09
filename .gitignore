@@ -1,0 +1,6 @@
+.ipynb_checkpoints/*
+.cache
+tracks_pool/*
+downloads_pool/*
+spotify_credentials
+
